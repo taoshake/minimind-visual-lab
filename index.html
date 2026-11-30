@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- 学习实验室的离线入口；所有脚本都随页面保存在本机。 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>学习地图 · MiniMind 可视化学习实验室</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23101b23'/%3E%3Cpath d='m6 14 14-8 14 8-14 8zm0 6 14 8 14-8m-28 6 14 8 14-8' fill='none' stroke='%2364e3c0' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到章节内容</a>
+  <aside class="sidebar" id="sidebar" aria-label="学习目录">
+    <a class="brand" href="#/home" aria-label="MiniMind 实验室首页">
+      <svg class="brand-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+        <path d="m3 13 19-10 19 10-19 10z" fill="currentColor" fill-opacity=".14"/>
+        <path d="m3 13 19-10 19 10-19 10z M3 21l19 10 19-10 M3 29l19 10 19-10" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <span><strong>MiniMind</strong><small>可视化学习实验室</small></span>
+    </a>
+    <nav class="chapter-nav" id="chapter-nav" aria-label="章节"></nav>
+    <div class="side-progress">
+      <div class="progress-heading"><span>学习足迹</span><span id="progress-count"></span></div>
+      <progress id="progress-bar" aria-label="已访问的章节"></progress>
+      <small id="progress-note">已访问章节保存在本机</small>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <button id="menu-button" class="icon-button menu-button" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false"></button>
+      <div id="breadcrumbs" class="breadcrumbs" aria-label="当前位置"></div>
+      <div class="top-tools"><span class="local-status"><i></i>本地实验室</span><button type="button" class="btn top-help" id="guide-button">使用指南</button></div>
+    </header>
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+    <noscript>请在浏览器中启用 JavaScript，以打开章节和交互实验。</noscript>
+  </div>
+  <dialog id="guide-dialog" aria-labelledby="guide-title">
+    <div class="dialog-top"><h2 id="guide-title">使用指南</h2><button type="button" id="close-guide" class="icon-button" aria-label="关闭指南"></button></div>
+    <ol class="guide-steps">
+      <li><strong>先从全景图出发</strong><p>点击结构图里的模块，了解它处理什么，再沿章节链接深入学习。</p></li>
+      <li><strong>亲手改一个条件</strong><p>在分词器里写下自己的句子，或在参数计算器里改变模型宽度，比较前后的数字。</p></li>
+      <li><strong>带着问题回到源码</strong><p>展开带行号的源码和“动手试试”，对照图里的变化核对自己的想法。</p></li>
+    </ol>
+    <p class="muted">可以随时用左侧目录跳转。勾号表示你已打开这一章，浏览器会在本机保存访问记录。</p>
+  </dialog>
+  <script src="js/core/ui.js"></script>
+  <script src="js/core/math.js"></script>
+  <script src="js/core/charts.js"></script>
+  <script src="js/core/codeview.js"></script>
+  <script src="js/data/source_snippets.js"></script>
+  <script src="js/data/tokenizer_data.js"></script>
+  <script src="js/data/corpus.js"></script>
+  <script src="js/tokenizer/bpe.js"></script>
+  <script src="js/engine/tensor.js"></script>
+  <script src="js/engine/minimind.js"></script>
+  <script src="js/engine/optim.js"></script>
+  <script src="js/engine/sampling.js"></script>
+  <script src="js/engine/trainer.js"></script>
+  <script src="js/core/lab.js"></script>
+  <script src="js/chapters/ch00_home.js"></script>
+  <script src="js/chapters/ch01_overview.js"></script>
+  <script src="js/chapters/ch02_tokenizer.js"></script>
+  <script src="js/chapters/ch03_embedding.js"></script>
+  <script src="js/chapters/ch04_rmsnorm.js"></script>
+  <script src="js/chapters/ch05_rope.js"></script>
+  <script src="js/chapters/ch06_attention.js"></script>
+  <script src="js/chapters/ch07_ffn.js"></script>
+  <script src="js/chapters/ch08_moe.js"></script>
+  <script src="js/chapters/ch09_forward.js"></script>
+  <script src="js/chapters/ch10_sampling.js"></script>
+  <script src="js/chapters/ch11_trainlab.js"></script>
+  <script src="js/chapters/ch12_pipeline.js"></script>
+  <script src="js/chapters/ch13_glossary.js"></script>
+  <script src="js/core/app.js"></script>
+</body>
+</html>
